@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Full-Stack Intern Demo</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell">
+    <header class="hero">
+        <p class="eyebrow">Spring Boot + JavaScript</p>
+        <h1>用一个小项目看懂 Java 全栈实习岗位</h1>
+        <p class="hero-copy">
+            这个页面本身就是一个前端示例，它通过 JavaScript 调用后端 REST API，
+            把“写代码、测试、修复问题、设计接口”这些技能串成一个完整流程。
+        </p>
+    </header>
+
+    <main class="layout">
+        <section class="panel">
+            <div class="section-heading">
+                <h2>岗位技能对应表</h2>
+                <p>先看概念，再看代码位置。</p>
+            </div>
+            <div id="skills-grid" class="skills-grid"></div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>提交一个问题</h2>
+                <p>这部分模拟“理解用户需求并写接口”。</p>
+            </div>
+            <form id="issue-form" class="issue-form">
+                <label>
+                    标题
+                    <input id="title" name="title" type="text" placeholder="例如：登录页报错信息需要更新" required>
+                </label>
+                <label>
+                    提出人
+                    <input id="requester" name="requester" type="text" placeholder="例如：客服团队" required>
+                </label>
+                <label>
+                    描述
+                    <textarea id="description" name="description" rows="4" placeholder="描述这个需求或 bug 的背景" required></textarea>
+                </label>
+                <button type="submit">提交到后端 API</button>
+            </form>
+            <p id="form-message" class="form-message"></p>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>问题列表</h2>
+                <p>点击按钮会调用 `PATCH /api/issues/{id}/status`。</p>
+            </div>
+            <div id="issues-list" class="issues-list"></div>
+        </section>
+    </main>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
+
